@@ -16,13 +16,12 @@ console.log("Semester: ",currentSemester);
 console.log("CGPA: ",CGPA);
 console.log("Currently Enrolled: ",isEnrolled);
 
-
 isEnrolled=false;
 let currentAge=age+1;
 let semester=currentSemester+2;
 CGPA=3.92;
 
-console.log("===========Student profile afer 1 years===============");
+console.log("===========Student profile after 1 years===============");
 console.log("Name: ",studentName);
 console.log("Age: ",currentAge);
 console.log("University: ",universityName);
